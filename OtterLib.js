@@ -1,3 +1,18 @@
+/*
+Spooky Scary Documentation!
+Create() needs to be called like Otter.Create('element'). some common elements to create are: div, p and, button
+BindBody() needs to be called like Otter.BindBody(element) what you put inside the parenthasis MUST be a const... well it doesnt have to be but if you have a non const variable as an element then you might have a bigger problem.
+BindHead() literaly just BindBody but for the head of the document
+ClassSelector() needs to be called like Otter.ClassSelector('element') and is used to well, get a node list of all elements in the class
+SetText() needs to be called like Otter.SetText('elementId','text') and is otherwise self explanatory
+BindElement() needs to be called like Otter.BindElement(element,'elementId')
+CheckElement() needs to be called like Otter.CheckElement('elementId') and simply checks if the element exists and returns true/false
+ReadElementId() needs to be called like Otter.ReadElementId('elementId')
+Doc is simply an alias for document
+Make() needs to be called like Otter.Make('element','destination'). Make() calls Create() so refer to such peices of documentation in required. Make() can be used to automaticly create and append an element to the document. If no destination is set Make() defaults to body.
+*/
+
+
 const Otter = {
     Doc: document,
     Create: (e) => {
